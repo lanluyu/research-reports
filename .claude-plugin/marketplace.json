@@ -1,0 +1,15 @@
+{
+  "name": "research-reports-marketplace",
+  "description": "Marketplace for the research-reports plugin",
+  "owner": {
+    "name": "lanluyu"
+  },
+  "plugins": [
+    {
+      "name": "research-reports",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "撰写专业多源、带引用、可事实核查研究报告的纪律体系;打包 writing-research-reports / research-cache / policy-sources 三个协同 skill。"
+    }
+  ]
+}

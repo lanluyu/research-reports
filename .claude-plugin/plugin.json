@@ -1,0 +1,19 @@
+{
+  "name": "research-reports",
+  "description": "撰写专业多源、带引用、可事实核查研究报告的纪律体系 —— 把对 AI 的信任转化为约束。含约 45 条命名机制:前置研究设计、并行取证、双轴证据分级、口径锚定、边界声明、多源审阅、定稿审计。打包 writing-research-reports / research-cache / policy-sources 三个协同 skill。",
+  "version": "0.1.0",
+  "homepage": "https://github.com/lanluyu/research-reports",
+  "repository": "https://github.com/lanluyu/research-reports",
+  "license": "MIT",
+  "keywords": [
+    "research-report",
+    "fact-checking",
+    "sanctions",
+    "geopolitics",
+    "due-diligence",
+    "investment-research",
+    "claude-code",
+    "claude-skill",
+    "agent-skills"
+  ]
+}
